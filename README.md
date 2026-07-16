@@ -47,15 +47,15 @@ Developed habitat suitability and proximity analyses for priority bird species a
 
 ---
 
-### 🌡 Urban Heat Mapping
+### ❄️ Temporal Snow Cover Mosaic
 
-Mapped shade availability along urban walking routes to evaluate pedestrian heat exposure and demonstrate GIS applications for public health and urban planning.
+Analyzed snow cover dependence of Rosy-finches across their wintering range in the Southern Rocky Mountains, featureing a temporal snow cover mosaic and banding statistics within a StoryMap.
 
 **Tools**
 - ArcGIS Online
-- Field Data Collection
-- GPS
-- Spatial Analysis
+- Esri StoryMaps
+- Esri Instant Apps
+- Python
 
 ---
 
