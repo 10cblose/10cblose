@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Camille Blose
+#Hi, I'm Camille Blose
 
 ### Environmental GIS Analyst | Conservation Biologist | Remote Sensing Enthusiast
 
@@ -8,9 +8,9 @@ Currently expanding my GIS expertise through the Geographic Information Systems 
 
 ---
 
-## 🛰 Featured Projects
+## Featured Projects
 
-### 🌲 Aspen Recovery After Wildfire
+### Aspen Recovery After Wildfire
 **NASA DEVELOP**
 
 Mapped post-fire aspen regeneration using NASA Earth observations to identify vulnerable young stands following the Spring Creek Fire. Produced GIS products that helped project partners prioritize areas for elk exclusion fencing.
@@ -23,7 +23,7 @@ Mapped post-fire aspen regeneration using NASA Earth observations to identify vu
 
 ---
 
-### 🍂 Riparian Phenology Validation
+### Riparian Phenology Validation
 
 Compared satellite-derived vegetation metrics with Nature's Notebook citizen science observations throughout the Colorado River Basin to evaluate observation quality and improve phenology monitoring.
 
@@ -35,7 +35,7 @@ Compared satellite-derived vegetation metrics with Nature's Notebook citizen sci
 
 ---
 
-### 🐦 Habitat Suitability Analysis
+### Habitat Suitability Analysis
 
 Developed habitat suitability and proximity analyses for priority bird species across the Austin metropolitan area using publicly available environmental datasets.
 
@@ -47,7 +47,7 @@ Developed habitat suitability and proximity analyses for priority bird species a
 
 ---
 
-### ❄️ Temporal Snow Cover Mosaic
+### Temporal Snow Cover Mosaic
 
 Analyzed snow cover dependence of Rosy-finches across their wintering range in the Southern Rocky Mountains, featureing a temporal snow cover mosaic and banding statistics within a StoryMap.
 
@@ -59,7 +59,7 @@ Analyzed snow cover dependence of Rosy-finches across their wintering range in t
 
 ---
 
-## 🛠 Technical Skills
+## Technical Skills
 
 ### GIS
 - ArcGIS Pro
@@ -90,7 +90,7 @@ Analyzed snow cover dependence of Rosy-finches across their wintering range in t
 
 ---
 
-## 📚 Publications
+## Publications
 
 ### NASA DEVELOP Technical Reports
 
@@ -100,7 +100,7 @@ Analyzed snow cover dependence of Rosy-finches across their wintering range in t
 
 ---
 
-## 🎓 Education
+## Education
 
 **Front Range Community College**
 - Geographic Information Systems Certificate *(In Progress)*
@@ -112,7 +112,7 @@ Analyzed snow cover dependence of Rosy-finches across their wintering range in t
 
 ---
 
-## 🌱 Professional Interests
+## Professional Interests
 
 - Environmental GIS
 - Natural Resource Management
